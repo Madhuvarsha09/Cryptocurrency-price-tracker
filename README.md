@@ -32,7 +32,7 @@ Installation 💻
 
 Clone the repository:
 
-git clone https://github.com/your-username/cryptocurrency-price-tracker.git
+git clone https://github.com/Madhuvarsha09/cryptocurrency-price-tracker.git
 
 
 Navigate to the project folder:
